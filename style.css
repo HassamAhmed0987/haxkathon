@@ -1,0 +1,32 @@
+
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fff2d8;
+}
+body a{
+    text-decoration: none;
+    color: black;
+}
+
+.cardcolor{
+    background-color: #F9E6D0;
+}
+.card2color{
+    background-color: #00373E;
+}
+.nav-item{
+    margin: 0 20px;
+}
+.herocontainer{
+    background-color: #F9E6D0;
+    overflow: hidden;
+}
